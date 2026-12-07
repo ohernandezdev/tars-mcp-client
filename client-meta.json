@@ -2,6 +2,7 @@
   "client_name": "T.A.R.S hack test",
   "client_uri": "https://github.com/ohernandezdev",
   "redirect_uris": [
+    "http://localhost:33418/callback",
     "http://127.0.0.1:33418/callback"
   ],
   "token_endpoint_auth_method": "none",
@@ -12,5 +13,5 @@
   "response_types": [
     "code"
   ],
-  "client_id": "https://raw.githubusercontent.com/ohernandezdev/tars-mcp-client/main/client-meta.json"
+  "client_id": "https://ohernandezdev.github.io/tars-mcp-client/client-meta.json"
 }
