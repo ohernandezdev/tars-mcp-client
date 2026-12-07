@@ -2,6 +2,7 @@
   "client_name": "T.A.R.S hack test",
   "client_uri": "https://github.com/ohernandezdev",
   "redirect_uris": [
+    "https://ohernandezdev.github.io/tars-mcp-client/cb",
     "http://localhost:33418/callback",
     "http://127.0.0.1:33418/callback"
   ],
